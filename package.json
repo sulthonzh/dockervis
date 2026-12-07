@@ -43,7 +43,7 @@
     "@changesets/cli": "^3.0.0",
     "@types/blessed": "^0.1.21",
     "@types/dockerode": "^4.0.1",
-    "@types/inquirer": "^9.0.3",
+    "@types/inquirer": "^10.0.0",
     "@types/jest": "^30.0.0",
     "@types/node": "^20.6.3",
     "@typescript-eslint/eslint-plugin": "^8.60.0",
